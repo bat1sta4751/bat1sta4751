@@ -19,14 +19,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/bat1sta4751/Batinfo"><strong>Batinfo</strong></a> &nbsp;<code>Rust</code> <code>MIT</code>
+      <a href="https://github.com/bat1sta4751/Batinfo"><strong>Batinfo</strong></a> &nbsp;<code>Rust</code> <code>GPL-3.0</code>
       <br /><br />
       <sub>Pure-Rust Windows system-tray peripheral battery monitor built with zero external crates.</sub>
       <br /><br />
       <sub><code>zero-crates</code> · <code>windows</code> · <code>system-tray</code></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/bat1sta4751/SecondScreen"><strong>SecondScreen</strong></a> &nbsp;<code>C#</code> <code>MIT</code>
+      <a href="https://github.com/bat1sta4751/SecondScreen"><strong>SecondScreen</strong></a> &nbsp;<code>C#</code> <code>GPL-3.0</code>
       <br /><br />
       <sub>Minimal, low-latency USB second monitor for Android tablets and phones on Windows.</sub>
       <br /><br />
@@ -42,7 +42,7 @@
   <img src="https://img.shields.io/badge/C%23_%2F_.NET-161b22?style=flat-square&logo=dotnet&logoColor=e6edf3" alt="C# / .NET" />
   <img src="https://img.shields.io/badge/Windows_Native-161b22?style=flat-square" alt="Windows Native" />
   <img src="https://img.shields.io/badge/Low--Latency-161b22?style=flat-square" alt="Low-Latency" />
-  <img src="https://img.shields.io/badge/Open_Source_%C2%B7_MIT-161b22?style=flat-square&logo=opensourceinitiative&logoColor=3fb950" alt="Open Source · MIT" />
+  <img src="https://img.shields.io/badge/Open_Source_%C2%B7_GPL--3.0-161b22?style=flat-square&logo=opensourceinitiative&logoColor=3fb950" alt="Open Source · GPL-3.0" />
 </p>
 
 ---
