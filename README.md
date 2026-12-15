@@ -18,14 +18,21 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
+      <a href="https://github.com/bat1sta4751/AirPro"><strong>AirPro</strong></a> &nbsp;<code>C#</code> <code>GPL-3.0</code>
+      <br /><br />
+      <sub>Native Windows AirPlay screen mirroring and low-latency audio receiver (.NET 10, D3D11, WASAPI).</sub>
+      <br /><br />
+      <sub><code>airplay</code> · <code>windows</code> · <code>direct3d11</code> · <code>wasapi</code></sub>
+    </td>
+    <td width="33%" valign="top">
       <a href="https://github.com/bat1sta4751/Batinfo"><strong>Batinfo</strong></a> &nbsp;<code>Rust</code> <code>GPL-3.0</code>
       <br /><br />
       <sub>Pure-Rust Windows system-tray peripheral battery monitor built with zero external crates.</sub>
       <br /><br />
       <sub><code>zero-crates</code> · <code>windows</code> · <code>system-tray</code></sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/bat1sta4751/SecondScreen"><strong>SecondScreen</strong></a> &nbsp;<code>C#</code> <code>GPL-3.0</code>
       <br /><br />
       <sub>Minimal, low-latency USB second monitor for Android tablets and phones on Windows.</sub>
